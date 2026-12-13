@@ -1,0 +1,2 @@
+- [ ] Agregué el JSON de mi caso
+- [ ] Las piezas, las funciones y los módulos coinciden con el libro

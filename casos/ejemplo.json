@@ -1,0 +1,15 @@
+{
+  "caso": "Ejemplo",
+  "piezas": ["Catalogo", "Prestamos", "Reservas"],
+  "funciones": ["BuscarLibro", "VerificarDisponibilidad", "RegistrarReserva"],
+  "relaciones": [
+    ["Catalogo", "BuscarLibro"],
+    ["Prestamos", "VerificarDisponibilidad"],
+    ["Reservas", "VerificarDisponibilidad"],
+    ["Reservas", "RegistrarReserva"]
+  ],
+  "modulos_esperados": [
+    ["Catalogo", "BuscarLibro"],
+    ["Prestamos", "Reservas", "VerificarDisponibilidad", "RegistrarReserva"]
+  ]
+}
