@@ -25,8 +25,12 @@ pip install -r requirements.txt
 
 ## Subir tu caso
 
-1. Crea tu rama con `git checkout -b caso-<tucaso>`.
-2. Copia `casos/plantilla.json` con el nombre de tu caso y llénalo. `casos/ejemplo.json` ya está resuelto.
-3. Sube tu rama y abre un pull request.
+Todos suben directo a `main`. Cada uno sube solo su archivo.
+
+1. Copia `casos/ejemplo.json`, ponle el nombre de tu caso (está en la tabla de arriba) y llénalo.
+2. En GitHub entra a la carpeta `casos`, elige **Add file > Upload files** y arrastra tu JSON.
+3. Deja marcado **Commit directly to the main branch** y presiona **Commit changes**.
+
+Si lo haces por consola, usa `git pull` antes de `git push`.
 
 Jose Luis ejecuta los casos con `cuadernos/ejecutar_caso.ipynb`.
