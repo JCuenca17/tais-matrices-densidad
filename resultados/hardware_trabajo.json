@@ -1,0 +1,154 @@
+{
+  "id": "dcgllgtq9bcs73a9gp90",
+  "equipo": "ibm_kingston",
+  "shots": 4096,
+  "enviado": "2026-12-15T15:20:36.372190+00:00",
+  "filas": [
+    {
+      "caso": "deutsch",
+      "variante": "constante_0",
+      "version": "modular",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        117,
+        105
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_0",
+      "version": "una_pieza",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        59,
+        128
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_1",
+      "version": "modular",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        117,
+        105
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_1",
+      "version": "una_pieza",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        59,
+        128
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_identidad",
+      "version": "modular",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_identidad",
+      "version": "una_pieza",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_negacion",
+      "version": "modular",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ]
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_negacion",
+      "version": "una_pieza",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ]
+    },
+    {
+      "caso": "grover",
+      "variante": "objetivo_11",
+      "version": "modular",
+      "esperado": "11",
+      "profundidad": 9,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        141,
+        140
+      ]
+    },
+    {
+      "caso": "grover",
+      "variante": "objetivo_11",
+      "version": "una_pieza",
+      "esperado": "11",
+      "profundidad": 10,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        141,
+        140
+      ]
+    },
+    {
+      "caso": "teleportacion",
+      "variante": "psi",
+      "version": "modular",
+      "esperado": null,
+      "profundidad": 16,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        42,
+        41,
+        40
+      ]
+    },
+    {
+      "caso": "teleportacion",
+      "variante": "psi",
+      "version": "una_pieza",
+      "esperado": null,
+      "profundidad": 15,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        42,
+        41,
+        40
+      ]
+    }
+  ]
+}

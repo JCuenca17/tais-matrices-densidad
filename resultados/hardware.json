@@ -1,0 +1,222 @@
+{
+  "id": "dcgllgtq9bcs73a9gp90",
+  "equipo": "ibm_kingston",
+  "shots": 4096,
+  "enviado": "2026-12-15T15:20:36.372190+00:00",
+  "uso_segundos": 15,
+  "estimacion": {
+    "quantum_seconds": null
+  },
+  "filas": [
+    {
+      "caso": "deutsch",
+      "variante": "constante_0",
+      "version": "modular",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        117,
+        105
+      ],
+      "acierto_hardware": 0.9973,
+      "cuentas": {
+        "0": 4085,
+        "1": 11
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_0",
+      "version": "una_pieza",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        59,
+        128
+      ],
+      "acierto_hardware": 0.999,
+      "cuentas": {
+        "0": 4092,
+        "1": 4
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_1",
+      "version": "modular",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        117,
+        105
+      ],
+      "acierto_hardware": 0.9958,
+      "cuentas": {
+        "0": 4079,
+        "1": 17
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_1",
+      "version": "una_pieza",
+      "esperado": "0",
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "qubits_fisicos": [
+        59,
+        128
+      ],
+      "acierto_hardware": 0.999,
+      "cuentas": {
+        "0": 4092,
+        "1": 4
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_identidad",
+      "version": "modular",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ],
+      "acierto_hardware": 0.9832,
+      "cuentas": {
+        "1": 4027,
+        "0": 69
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_identidad",
+      "version": "una_pieza",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ],
+      "acierto_hardware": 0.9829,
+      "cuentas": {
+        "1": 4026,
+        "0": 70
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_negacion",
+      "version": "modular",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ],
+      "acierto_hardware": 0.9832,
+      "cuentas": {
+        "1": 4027,
+        "0": 69
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_negacion",
+      "version": "una_pieza",
+      "esperado": "1",
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "qubits_fisicos": [
+        59,
+        75
+      ],
+      "acierto_hardware": 0.9829,
+      "cuentas": {
+        "1": 4026,
+        "0": 70
+      }
+    },
+    {
+      "caso": "grover",
+      "variante": "objetivo_11",
+      "version": "modular",
+      "esperado": "11",
+      "profundidad": 9,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        141,
+        140
+      ],
+      "acierto_hardware": 0.9785,
+      "cuentas": {
+        "11": 4008,
+        "01": 43,
+        "10": 40,
+        "00": 5
+      }
+    },
+    {
+      "caso": "grover",
+      "variante": "objetivo_11",
+      "version": "una_pieza",
+      "esperado": "11",
+      "profundidad": 10,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        141,
+        140
+      ],
+      "acierto_hardware": 0.9678,
+      "cuentas": {
+        "11": 3964,
+        "01": 58,
+        "10": 63,
+        "00": 11
+      }
+    },
+    {
+      "caso": "teleportacion",
+      "variante": "psi",
+      "version": "modular",
+      "esperado": null,
+      "profundidad": 16,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        42,
+        41,
+        40
+      ],
+      "acierto_hardware": 0.9207,
+      "cuentas": {
+        "bob=0": 3771,
+        "bob=1": 325
+      }
+    },
+    {
+      "caso": "teleportacion",
+      "variante": "psi",
+      "version": "una_pieza",
+      "esperado": null,
+      "profundidad": 15,
+      "compuertas_2q": 2,
+      "qubits_fisicos": [
+        42,
+        41,
+        40
+      ],
+      "acierto_hardware": 0.9397,
+      "cuentas": {
+        "bob=0": 3849,
+        "bob=1": 247
+      }
+    }
+  ]
+}
