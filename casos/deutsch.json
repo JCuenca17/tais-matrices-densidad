@@ -1,0 +1,22 @@
+{
+  "caso": "Deutsch",
+  "piezas": ["Init", "Uf", "GlobalProperty", "Measurement"],
+  "funciones": [
+    "Superposition",
+    "QuantumParallelism",
+    "QuantumInterference",
+    "MeasureBalanced"
+  ],
+  "relaciones": [
+    ["Init", "Superposition"],
+    ["Uf", "QuantumParallelism"],
+    ["GlobalProperty", "QuantumInterference"],
+    ["Measurement", "MeasureBalanced"]
+  ],
+  "modulos_esperados": [
+    ["Init", "Superposition"],
+    ["Uf", "QuantumParallelism"],
+    ["GlobalProperty", "QuantumInterference"],
+    ["Measurement", "MeasureBalanced"]
+  ]
+}
