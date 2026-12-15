@@ -1,0 +1,27 @@
+{
+  "caso": "Teleportacion",
+  "piezas": [
+    "Init",
+    "Decoding",
+    "Measurements",
+    "Encoding"
+  ],
+  "funciones": [
+    "CoLocatedEPRPair",
+    "LocalEPRPair",
+    "Measure2qubits",
+    "Paulitransforms"
+  ],
+  "relaciones": [
+    ["Init", "CoLocatedEPRPair"],
+    ["Decoding", "LocalEPRPair"],
+    ["Measurements", "Measure2qubits"],
+    ["Encoding", "Paulitransforms"]
+  ],
+  "modulos_esperados": [
+    ["Init", "CoLocatedEPRPair"],
+    ["Decoding", "LocalEPRPair"],
+    ["Measurements", "Measure2qubits"],
+    ["Encoding", "Paulitransforms"]
+  ]
+}
