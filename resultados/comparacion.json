@@ -1,0 +1,167 @@
+{
+  "modularizacion": {
+    "deutsch": {
+      "fuente": "repositorio",
+      "piezas": 4,
+      "funciones": 4,
+      "relaciones": 4,
+      "suma_grados": 8,
+      "modulos": [
+        [
+          "Superposition",
+          "Init"
+        ],
+        [
+          "QuantumParallelism",
+          "Uf"
+        ],
+        [
+          "QuantumInterference",
+          "GlobalProperty"
+        ],
+        [
+          "MeasureBalanced",
+          "Measurement"
+        ]
+      ],
+      "n_modulos": 4,
+      "coinciden_libro": true
+    },
+    "grover": {
+      "fuente": "repositorio",
+      "piezas": 4,
+      "funciones": 4,
+      "relaciones": 5,
+      "suma_grados": 10,
+      "modulos": [
+        [
+          "Superposition",
+          "Init"
+        ],
+        [
+          "MarkTarget",
+          "InversionAboutAverage",
+          "Oracle",
+          "Amplification"
+        ],
+        [
+          "MeasureTarget",
+          "Measurement"
+        ]
+      ],
+      "n_modulos": 3,
+      "coinciden_libro": true
+    },
+    "teleportacion": {
+      "fuente": "repositorio",
+      "piezas": 4,
+      "funciones": 4,
+      "relaciones": 4,
+      "suma_grados": 8,
+      "modulos": [
+        [
+          "CoLocatedEPRPair",
+          "Init"
+        ],
+        [
+          "LocalEPRPair",
+          "Decoding"
+        ],
+        [
+          "Measure2qubits",
+          "Measurements"
+        ],
+        [
+          "Paulitransforms",
+          "Encoding"
+        ]
+      ],
+      "n_modulos": 4,
+      "coinciden_libro": true
+    },
+    "command": {
+      "fuente": "repositorio",
+      "piezas": 5,
+      "funciones": 5,
+      "relaciones": 7,
+      "suma_grados": 14,
+      "modulos": [
+        [
+          "ExecuteCommand",
+          "SpecifyCommand",
+          "ICommand",
+          "ConcreteCommand"
+        ],
+        [
+          "Invoke",
+          "ActionInvoker"
+        ],
+        [
+          "ReceiverAction",
+          "SpecifyReceiver",
+          "IFileReceiver",
+          "ConcreteReceiver"
+        ]
+      ],
+      "n_modulos": 3,
+      "coinciden_libro": true
+    }
+  },
+  "circuitos": {
+    "equipo": "ibm_kingston",
+    "shots": 4096,
+    "trabajo": "dcgllgtq9bcs73a9gp90",
+    "fecha": "2026-12-15",
+    "uso_segundos": 15,
+    "casos": {
+      "deutsch": {
+        "modular": {
+          "profundidad": 6,
+          "compuertas_2q": 1,
+          "acierto_ideal": 1.0,
+          "acierto_ruido": 0.994,
+          "acierto_real": 0.9899
+        },
+        "una_pieza": {
+          "profundidad": 6,
+          "compuertas_2q": 1,
+          "acierto_ideal": 1.0,
+          "acierto_ruido": 0.9944,
+          "acierto_real": 0.9909
+        }
+      },
+      "grover": {
+        "modular": {
+          "profundidad": 9,
+          "compuertas_2q": 2,
+          "acierto_ideal": 1.0,
+          "acierto_ruido": 0.9751,
+          "acierto_real": 0.9785
+        },
+        "una_pieza": {
+          "profundidad": 10,
+          "compuertas_2q": 2,
+          "acierto_ideal": 1.0,
+          "acierto_ruido": 0.9751,
+          "acierto_real": 0.9678
+        }
+      },
+      "teleportacion": {
+        "modular": {
+          "profundidad": 16,
+          "compuertas_2q": 2,
+          "acierto_ideal": 1.0,
+          "acierto_ruido": 0.9746,
+          "acierto_real": 0.9207
+        },
+        "una_pieza": {
+          "profundidad": 15,
+          "compuertas_2q": 2,
+          "acierto_ideal": 1.0,
+          "acierto_ruido": 0.9746,
+          "acierto_real": 0.9397
+        }
+      }
+    }
+  }
+}
