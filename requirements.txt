@@ -1,6 +1,7 @@
 numpy>=2.0
 qiskit[visualization]>=2.0
 qiskit-ibm-runtime>=0.40
+qiskit-aer>=0.17
 matplotlib
 pytest
 jupyter

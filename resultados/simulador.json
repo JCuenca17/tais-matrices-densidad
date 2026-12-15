@@ -1,0 +1,178 @@
+{
+  "equipo_ruido": "FakeTorino",
+  "shots": 4096,
+  "filas": [
+    {
+      "caso": "deutsch",
+      "variante": "constante_0",
+      "version": "modular",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9941,
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "cuentas_ruido": {
+        "0": 4072,
+        "1": 24
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_0",
+      "version": "una_pieza",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9949,
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "cuentas_ruido": {
+        "0": 4075,
+        "1": 21
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_1",
+      "version": "modular",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9941,
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "cuentas_ruido": {
+        "0": 4072,
+        "1": 24
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "constante_1",
+      "version": "una_pieza",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9949,
+      "profundidad": 3,
+      "compuertas_2q": 0,
+      "cuentas_ruido": {
+        "0": 4075,
+        "1": 21
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_identidad",
+      "version": "modular",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9939,
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "cuentas_ruido": {
+        "1": 4071,
+        "0": 25
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_identidad",
+      "version": "una_pieza",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9939,
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "cuentas_ruido": {
+        "1": 4071,
+        "0": 25
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_negacion",
+      "version": "modular",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9939,
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "cuentas_ruido": {
+        "1": 4071,
+        "0": 25
+      }
+    },
+    {
+      "caso": "deutsch",
+      "variante": "balanceada_negacion",
+      "version": "una_pieza",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9939,
+      "profundidad": 6,
+      "compuertas_2q": 1,
+      "cuentas_ruido": {
+        "1": 4071,
+        "0": 25
+      }
+    },
+    {
+      "caso": "grover",
+      "variante": "objetivo_11",
+      "version": "modular",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9751,
+      "profundidad": 10,
+      "compuertas_2q": 2,
+      "cuentas_ruido": {
+        "11": 3994,
+        "01": 36,
+        "10": 55,
+        "00": 11
+      }
+    },
+    {
+      "caso": "grover",
+      "variante": "objetivo_11",
+      "version": "una_pieza",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9751,
+      "profundidad": 10,
+      "compuertas_2q": 2,
+      "cuentas_ruido": {
+        "11": 3994,
+        "01": 36,
+        "10": 55,
+        "00": 11
+      }
+    },
+    {
+      "caso": "teleportacion",
+      "variante": "psi",
+      "version": "modular",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9746,
+      "profundidad": 16,
+      "compuertas_2q": 2,
+      "cuentas_ruido": {
+        "1 01": 32,
+        "0 11": 1048,
+        "0 00": 962,
+        "0 10": 973,
+        "0 01": 1009,
+        "1 00": 29,
+        "1 10": 25,
+        "1 11": 18
+      }
+    },
+    {
+      "caso": "teleportacion",
+      "variante": "psi",
+      "version": "una_pieza",
+      "acierto_ideal": 1.0,
+      "acierto_ruido": 0.9746,
+      "profundidad": 15,
+      "compuertas_2q": 2,
+      "cuentas_ruido": {
+        "1 01": 32,
+        "0 11": 1048,
+        "0 00": 962,
+        "0 10": 973,
+        "0 01": 1009,
+        "1 00": 29,
+        "1 10": 25,
+        "1 11": 18
+      }
+    }
+  ]
+}
