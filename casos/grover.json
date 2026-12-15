@@ -1,0 +1,17 @@
+{
+  "caso": "Grover",
+  "piezas": ["Init", "Oracle", "Amplification", "Measurement"],
+  "funciones": ["Superposition", "MarkTarget", "InversionAboutAverage", "MeasureTarget"],
+  "relaciones": [
+    ["Init", "Superposition"],
+    ["Oracle", "MarkTarget"],
+    ["Amplification", "MarkTarget"],
+    ["Amplification", "InversionAboutAverage"],
+    ["Measurement", "MeasureTarget"]
+  ],
+  "modulos_esperados": [
+    ["Init", "Superposition"],
+    ["Oracle", "Amplification", "MarkTarget", "InversionAboutAverage"],
+    ["Measurement", "MeasureTarget"]
+  ]
+}
