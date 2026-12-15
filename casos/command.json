@@ -1,0 +1,65 @@
+{
+  "caso": "Command",
+  "piezas": [
+    "ICommand",
+    "ConcreteCommand",
+    "ActionInvoker",
+    "IFileReceiver",
+    "ConcreteReceiver"
+  ],
+  "funciones": [
+    "ExecuteCommand",
+    "SpecifyCommand",
+    "Invoke",
+    "ReceiverAction",
+    "SpecifyReceiver"
+  ],
+  "relaciones": [
+    [
+      "ICommand",
+      "ExecuteCommand"
+    ],
+    [
+      "ConcreteCommand",
+      "ExecuteCommand"
+    ],
+    [
+      "ConcreteCommand",
+      "SpecifyCommand"
+    ],
+    [
+      "ActionInvoker",
+      "Invoke"
+    ],
+    [
+      "IFileReceiver",
+      "ReceiverAction"
+    ],
+    [
+      "ConcreteReceiver",
+      "ReceiverAction"
+    ],
+    [
+      "ConcreteReceiver",
+      "SpecifyReceiver"
+    ]
+  ],
+  "modulos_esperados": [
+    [
+      "ICommand",
+      "ConcreteCommand",
+      "ExecuteCommand",
+      "SpecifyCommand"
+    ],
+    [
+      "ActionInvoker",
+      "Invoke"
+    ],
+    [
+      "IFileReceiver",
+      "ConcreteReceiver",
+      "ReceiverAction",
+      "SpecifyReceiver"
+    ]
+  ]
+}
